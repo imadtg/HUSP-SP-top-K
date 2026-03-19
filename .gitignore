@@ -1,0 +1,7 @@
+.idea/
+*.iml
+*.class
+exported_results/
+patterns_*.txt
+results_TKHUSP-Miner*.txt
+tmp/
